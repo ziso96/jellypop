@@ -1,0 +1,93 @@
+<resources>
+    <string name="tagline">jeleni partlat, stresi at</string>
+    <string name="play">OYNA</string>
+    <string name="zen_mode">ZEN REJİMİ</string>
+    <string name="daily_n">GÜNLÜK #%d</string>
+    <string name="sound_on">SƏS AÇIQ</string>
+    <string name="sound_off">SƏS BAĞLI</string>
+    <string name="best_n">REKORD %d</string>
+    <string name="score">XAL</string>
+    <string name="zen">ZEN</string>
+    <string name="popped_n">%d partladı</string>
+    <string name="today_n">BU GÜN %d</string>
+    <string name="hint">Bir-birinə toxunan eyni rəngli jelelərə bas!</string>
+    <string name="hint_daily">Bu gün hamı üçün eyni jelelər. 60 saniyə!</string>
+    <string name="daily_new">bu gün yeni tapşırıq</string>
+    <string name="daily_today_n">bu gün %d</string>
+    <string name="streak_short_n">%d günlük seriya</string>
+    <string name="combo_n">KOMBO x%d</string>
+    <string name="boom">BUM!</string>
+    <string name="paused">FASİLƏ</string>
+    <string name="resume">DAVAM ET</string>
+    <string name="menu">MENYU</string>
+    <string name="retry">YENİDƏN</string>
+    <string name="jar_full">BANKA DOLDU!</string>
+    <string name="times_up">VAXT BİTDİ!</string>
+    <string name="new_best">YENİ REKORD!</string>
+    <string name="new_today_best">GÜNÜN YENİ REKORDU!</string>
+    <string name="today_best_n">GÜNÜN REKORDU %d</string>
+    <string name="streak_n">%d GÜNLÜK SERİYA</string>
+    <string name="same_for_everyone">Bu gün hamı üçün eyni jelelər</string>
+    <string name="next_daily">Növbəti günlük: %1$d saat %2$d dəq sonra</string>
+
+    <string name="lang_label">DİL: %s</string>
+    <string name="lang_auto">AVTO</string>
+    <string name="skins">DƏRİLƏR</string>
+    <string name="skins_title">JELE DƏRİLƏRİ</string>
+    <string name="popped_total">Partladılan jele: %d</string>
+    <string name="selected">SEÇİLİB</string>
+    <string name="tap_to_use">seçmək üçün bas</string>
+    <string name="unlock_at">açmaq üçün %d partlat</string>
+    <string name="back">GERİ</string>
+    <string name="new_skin">YENİ DƏRİ!</string>
+    <string name="skin_classic">Klassik</string>
+    <string name="skin_cat">Pişik</string>
+    <string name="skin_monster">Canavar</string>
+    <string name="skin_marshmallow">Zefir</string>
+    <string name="skin_panda">Panda</string>
+    <string name="skin_bunny">Dovşan</string>
+    <string name="skin_bear">Ayıcıq</string>
+    <string name="skin_frog">Qurbağa</string>
+    <string name="skin_pig">Donuzcuq</string>
+    <string name="skin_chick">Cücə</string>
+    <string name="skin_penguin">Pinqvin</string>
+    <string name="skin_owl">Bayquş</string>
+    <string name="skin_alien">Yadplanetli</string>
+    <string name="skin_robot">Robot</string>
+    <string name="skin_ninja">Ninja</string>
+    <string name="skin_vampire">Vampir</string>
+    <string name="skin_cool">Havalı</string>
+    <string name="skin_king">Kral</string>
+    <string name="skin_star">Ulduz</string>
+    <string name="skin_neon">Neon</string>
+    <string name="ads_each">Hər dəri %d reklama baxdıqdan sonra açılır</string>
+    <string name="watch_ad_n">▶ reklam %1$d/%2$d</string>
+    <string name="ad_progress">Baxılan reklam: %1$d/%2$d</string>
+    <string name="ad_loading">Reklam yüklənir… bir azdan yenidən bas</string>
+    <string name="ad_failed">Hazırda reklam yoxdur. İnterneti yoxla.</string>
+
+    <string name="settings">AYARLAR</string>
+    <string name="set_count">Eyni anda düşən jele</string>
+    <string name="set_interval">Düşmə aralığı</string>
+    <string name="set_speed">Düşmə sürəti</string>
+    <string name="sec_fmt">%.1f san</string>
+    <string name="settings_note">Hər rejimin öz ayarı var. Günlük hamı üçün eynidir.</string>
+    <string name="reset">SIFIRLA</string>
+    <string name="privacy_policy">Məxfilik siyasəti</string>
+    <string name="ad_privacy">Reklam məxfiliyi</string>
+    <string name="music_on">MUSİQİ AÇIQ</string>
+    <string name="music_off">MUSİQİ BAĞLI</string>
+    <string name="vibe_on">TİTRƏMƏ AÇIQ</string>
+    <string name="vibe_off">TİTRƏMƏ BAĞLI</string>
+    <string name="zap">ŞİMŞƏK!</string>
+    <string name="mega">MEQA PARTLAYIŞ!</string>
+
+    <string-array name="praise">
+        <item>ƏLA!</item>
+        <item>ŞİRİN!</item>
+        <item>ŞİRƏLİ!</item>
+        <item>TİTRƏK!</item>
+        <item>YUMŞAQ!</item>
+        <item>JELE-LƏZZƏT!</item>
+    </string-array>
+</resources>

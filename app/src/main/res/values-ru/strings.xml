@@ -1,0 +1,93 @@
+<resources>
+    <string name="tagline">лопай желе, снимай стресс</string>
+    <string name="play">ИГРАТЬ</string>
+    <string name="zen_mode">ДЗЕН-РЕЖИМ</string>
+    <string name="daily_n">ЗАДАНИЕ ДНЯ #%d</string>
+    <string name="sound_on">ЗВУК ВКЛ</string>
+    <string name="sound_off">ЗВУК ВЫКЛ</string>
+    <string name="best_n">РЕКОРД %d</string>
+    <string name="score">ОЧКИ</string>
+    <string name="zen">ДЗЕН</string>
+    <string name="popped_n">лопнуто: %d</string>
+    <string name="today_n">СЕГОДНЯ %d</string>
+    <string name="hint">Нажимай на соседние желе одного цвета!</string>
+    <string name="hint_daily">Сегодня у всех одинаковые желе. 60 секунд!</string>
+    <string name="daily_new">новое задание сегодня</string>
+    <string name="daily_today_n">сегодня %d</string>
+    <string name="streak_short_n">серия: %d дн.</string>
+    <string name="combo_n">КОМБО x%d</string>
+    <string name="boom">БУМ!</string>
+    <string name="paused">ПАУЗА</string>
+    <string name="resume">ПРОДОЛЖИТЬ</string>
+    <string name="menu">МЕНЮ</string>
+    <string name="retry">ЕЩЁ РАЗ</string>
+    <string name="jar_full">БАНКА ПОЛНА!</string>
+    <string name="times_up">ВРЕМЯ ВЫШЛО!</string>
+    <string name="new_best">НОВЫЙ РЕКОРД!</string>
+    <string name="new_today_best">НОВЫЙ РЕКОРД ДНЯ!</string>
+    <string name="today_best_n">РЕКОРД ДНЯ %d</string>
+    <string name="streak_n">СЕРИЯ: %d ДН.</string>
+    <string name="same_for_everyone">Сегодня у всех одинаковые желе</string>
+    <string name="next_daily">Новое задание через %1$d ч %2$d мин</string>
+
+    <string name="lang_label">ЯЗЫК: %s</string>
+    <string name="lang_auto">АВТО</string>
+    <string name="skins">СКИНЫ</string>
+    <string name="skins_title">СКИНЫ ЖЕЛЕ</string>
+    <string name="popped_total">Лопнуто желе: %d</string>
+    <string name="selected">ВЫБРАНО</string>
+    <string name="tap_to_use">нажми, чтобы выбрать</string>
+    <string name="unlock_at">лопни %d, чтобы открыть</string>
+    <string name="back">НАЗАД</string>
+    <string name="new_skin">НОВЫЙ СКИН!</string>
+    <string name="skin_classic">Классика</string>
+    <string name="skin_cat">Котик</string>
+    <string name="skin_monster">Монстр</string>
+    <string name="skin_marshmallow">Зефир</string>
+    <string name="skin_panda">Панда</string>
+    <string name="skin_bunny">Зайка</string>
+    <string name="skin_bear">Мишка</string>
+    <string name="skin_frog">Лягушонок</string>
+    <string name="skin_pig">Хрюша</string>
+    <string name="skin_chick">Цыплёнок</string>
+    <string name="skin_penguin">Пингвин</string>
+    <string name="skin_owl">Совёнок</string>
+    <string name="skin_alien">Пришелец</string>
+    <string name="skin_robot">Робот</string>
+    <string name="skin_ninja">Ниндзя</string>
+    <string name="skin_vampire">Вампир</string>
+    <string name="skin_cool">Крутыш</string>
+    <string name="skin_king">Король</string>
+    <string name="skin_star">Звезда</string>
+    <string name="skin_neon">Неон</string>
+    <string name="ads_each">Каждый скин: посмотрите рекламу %d раз(а)</string>
+    <string name="watch_ad_n">▶ реклама %1$d/%2$d</string>
+    <string name="ad_progress">Просмотрено: %1$d/%2$d</string>
+    <string name="ad_loading">Реклама загружается… нажмите чуть позже</string>
+    <string name="ad_failed">Сейчас нет рекламы. Проверьте интернет.</string>
+
+    <string name="settings">НАСТРОЙКИ</string>
+    <string name="set_count">Желе за раз</string>
+    <string name="set_interval">Интервал падения</string>
+    <string name="set_speed">Скорость падения</string>
+    <string name="sec_fmt">%.1f с</string>
+    <string name="settings_note">У каждого режима свои настройки. Задание дня у всех одинаковое.</string>
+    <string name="reset">СБРОС</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+    <string name="ad_privacy">Конфиденциальность рекламы</string>
+    <string name="music_on">МУЗЫКА ВКЛ</string>
+    <string name="music_off">МУЗЫКА ВЫКЛ</string>
+    <string name="vibe_on">ВИБРАЦИЯ ВКЛ</string>
+    <string name="vibe_off">ВИБРАЦИЯ ВЫКЛ</string>
+    <string name="zap">МОЛНИЯ!</string>
+    <string name="mega">МЕГА-ВЗРЫВ!</string>
+
+    <string-array name="praise">
+        <item>КЛАСС!</item>
+        <item>СЛАДКО!</item>
+        <item>СОЧНО!</item>
+        <item>ДРОЖЬ!</item>
+        <item>МЯГКО!</item>
+        <item>ЖЕЛЕ-ВОСТОРГ!</item>
+    </string-array>
+</resources>

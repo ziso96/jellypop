@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Play upload key - never commit, keep backups elsewhere
+*.jks
+*.keystore
+keystore.properties
+
+# Real AdMob ids - never commit
+admob.properties

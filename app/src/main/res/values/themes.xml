@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.JellyPop" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/jar_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>    </style>
+    <color name="jar_bg">#2B1B4A</color>
+    <color name="icon_bg">#FF5C9E</color>
+</resources>
