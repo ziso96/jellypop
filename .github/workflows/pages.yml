@@ -1,6 +1,6 @@
 name: pages
 
-# Publishes this static site to GitHub Pages on every push to main.
+# Publishes the project page (index.html, README.md and store/) to GitHub Pages on every push to main.
 # One-time setup: Settings → Pages → Build and deployment → Source: "GitHub Actions".
 on:
   push:
@@ -24,9 +24,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - run: mkdir _site && cp -r index.html README.md store _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
