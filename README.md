@@ -2,7 +2,7 @@
 
 A colourful pop-the-jellies puzzle game for Android, written in **Kotlin** with a hand-made 2D engine: one custom `View` that draws everything on a `Canvas`, with no game engine and no third-party UI libraries.
 
-**Project page:** [ziso96.github.io/jellypop/](https://ziso96.github.io/jellypop/)
+**Project page:** [ziso96.github.io/jellypop/](https://ziso96.github.io/jellypop/) · **Try it on a phone:** [demo APK](https://github.com/ziso96/jellypop/releases/latest) (Android 8.0+, test ads)
 
 <p>
   <img src="store/graphics/screen1_menu.png" width="200" alt="Main menu">
